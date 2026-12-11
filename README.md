@@ -1,4 +1,4 @@
-# OnurEngine (BetaOne)
+# OnurEngine
 
 A chess engine that combines classical chess evaluation with a deep learning model I trained myself. It utilizes a combination of mathematical move calculation and an artificial intelligence network.
 
